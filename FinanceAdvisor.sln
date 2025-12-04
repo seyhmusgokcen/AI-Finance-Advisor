@@ -1,0 +1,87 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinanceAdvisor.Domain", "FinanceAdvisor.Domain\FinanceAdvisor.Domain.csproj", "{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinanceAdvisor.Application", "FinanceAdvisor.Application\FinanceAdvisor.Application.csproj", "{B2C3D4E5-F678-90AB-CDEF-123456789012}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinanceAdvisor.Infrastructure", "FinanceAdvisor.Infrastructure\FinanceAdvisor.Infrastructure.csproj", "{C3D4E5F6-7890-ABCD-EF12-345678901234}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinanceAdvisor.ML", "FinanceAdvisor.ML\FinanceAdvisor.ML.csproj", "{D4E5F678-90AB-CDEF-1234-567890123456}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinanceAdvisor.API", "FinanceAdvisor.API\FinanceAdvisor.API.csproj", "{E5F67890-ABCD-EF12-3456-789012345678}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinanceAdvisor.Tests", "FinanceAdvisor.Tests\FinanceAdvisor.Tests.csproj", "{F6789012-3456-7890-ABCD-EF123456789A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "FinanceAdvisor.WebApp", "FinanceAdvisor.WebApp", "{C74D5C80-B7B9-47C7-BAF0-0BDCC91FCE9E}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+		package.json = package.json
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "public", "public", "{772999A5-EFE1-4BFB-9809-9C4EAF736FAB}"
+	ProjectSection(SolutionItems) = preProject
+		index.html = index.html
+		manifest.json = manifest.json
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{FA72C1D2-3016-4087-BF14-50B18E7B266F}"
+	ProjectSection(SolutionItems) = preProject
+		App.css = App.css
+		App.jsx = App.jsx
+		index.css = index.css
+		index.js = index.js
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "components", "components", "{363C8A89-E19E-46CC-B51D-713B2E310E01}"
+	ProjectSection(SolutionItems) = preProject
+		Dashboard.css = Dashboard.css
+		Dashboard.jsx = Dashboard.jsx
+		RiskAnalysis.css = RiskAnalysis.css
+		RiskAnalysis.jsx = RiskAnalysis.jsx
+		TransactionList.css = TransactionList.css
+		TransactionList.jsx = TransactionList.jsx
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2C3D4E5-F678-90AB-CDEF-123456789012}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2C3D4E5-F678-90AB-CDEF-123456789012}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2C3D4E5-F678-90AB-CDEF-123456789012}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2C3D4E5-F678-90AB-CDEF-123456789012}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3D4E5F6-7890-ABCD-EF12-345678901234}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3D4E5F6-7890-ABCD-EF12-345678901234}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3D4E5F6-7890-ABCD-EF12-345678901234}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3D4E5F6-7890-ABCD-EF12-345678901234}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D4E5F678-90AB-CDEF-1234-567890123456}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D4E5F678-90AB-CDEF-1234-567890123456}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D4E5F678-90AB-CDEF-1234-567890123456}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D4E5F678-90AB-CDEF-1234-567890123456}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E5F67890-ABCD-EF12-3456-789012345678}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5F67890-ABCD-EF12-3456-789012345678}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5F67890-ABCD-EF12-3456-789012345678}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5F67890-ABCD-EF12-3456-789012345678}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F6789012-3456-7890-ABCD-EF123456789A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6789012-3456-7890-ABCD-EF123456789A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6789012-3456-7890-ABCD-EF123456789A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6789012-3456-7890-ABCD-EF123456789A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{772999A5-EFE1-4BFB-9809-9C4EAF736FAB} = {C74D5C80-B7B9-47C7-BAF0-0BDCC91FCE9E}
+		{FA72C1D2-3016-4087-BF14-50B18E7B266F} = {C74D5C80-B7B9-47C7-BAF0-0BDCC91FCE9E}
+		{363C8A89-E19E-46CC-B51D-713B2E310E01} = {FA72C1D2-3016-4087-BF14-50B18E7B266F}
+	EndGlobalSection
+EndGlobal
